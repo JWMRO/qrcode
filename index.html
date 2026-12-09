@@ -1,3 +1,203 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工具箱</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 60px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #333;
+            border-bottom: 2px solid #444;
+        }
+
+        nav {
+            display: flex;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 5px 10px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+
+        /* Hero Section Styles */
+        .hero {
+            text-align: center;
+            padding: 105px 20px 75px;
+        }
+
+        .hero-label {
+            color: #2563eb;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            margin: 20px 0;
+            letter-spacing: -2px;
+        }
+
+        .hero p {
+            color: #777;
+            font-size: 16px;
+            max-width: 520px;
+            margin: auto;
+        }
+
+        /*tool box*/
+        .tools {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 25px 100px;
+        }
+
+        .section-title {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .tool-card {
+            background: #fff;
+            border: 1px solid #eaeaea;
+            border-radius: 14px;
+            padding: 30px;
+            text-decoration: none;
+            color: #222;
+            transition: 0.25s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-5px);
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .tool-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f1f5f9;
+            border-radius: 10px;
+            font-size: 23px;
+            margin-bottom: 22px;
+        }
+
+        .tool-card h3 {
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .tool-card p {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .tool-link {
+            color: #2563eb;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* 頁尾 */
+        footer {
+            border-top: 1px solid #eee;
+            padding: 25px;
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">工具箱</div>
+
+        <nav>
+            <a href="#home">首頁</a>
+            <a href="#about">關於</a>
+            <a href="#tools">所有工具</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-label">WELCOME TO OUR WEBSITE</div>
+        <h1>工具箱</h1>
+        <p>一些線上小工具，提供給大家使用</p>
+    </section>
+
+
+    <main class="tools" id="home">
+        <h2 class="section-title">所有工具</h2>
+        <div class="tool-grid">
+
+            <!-- QRcode -->
+            <a href="./QR/index.html" class="tool-card">
+                <h3>QR Code Generator</h3>
+                <p>生成 QR Code</p>
+                <span class="tool-link">開啟工具</span>
+            </a>
+
+            <!--URLshortener-->
+            <a href="./URLshort/index.html" class="tool-card">
+                <h3>URL Shortener</h3>
+                <p>縮短 URL 連結</p>
+                <span class="tool-link">開啟工具</span>
+            </a>
+        </div>
+    </main>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">關於我</h2>
+        <p>這是關於我的內容。</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Your Company. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+=======
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -41,3 +241,4 @@
 </body>
 </html>
 
+>>>>>>> c227b4bfd40f0b13f9149c0677d52a9e68b6ee10
